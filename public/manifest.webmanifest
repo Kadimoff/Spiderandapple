@@ -1,0 +1,12 @@
+{
+  "name": "Hörümçək və Alma Pixel Oyunu",
+  "short_name": "Hörümçək",
+  "description": "Pixel-art browser oyunu: alma topla, qutuları aç, moneta qazan və Zmey Zloviçdən qaç.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11141b",
+  "theme_color": "#11141b",
+  "lang": "az",
+  "categories": ["games", "entertainment"],
+  "orientation": "any"
+}
